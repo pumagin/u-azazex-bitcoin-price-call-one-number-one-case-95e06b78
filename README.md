@@ -1,8 +1,8 @@
 # Bitcoin Price Call: One Number, One Case
 
 [![make.fun](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![make.fun rank](https://make.fun/badge/pumagin/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![make.fun reward](https://make.fun/badge/pumagin/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/pumagin/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/pumagin/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
 One definite BTC/USD forecast for **21:00 WIB (14:00 UTC), 5 December 2026**,
 written by `main.ts` to `/output/entry.txt`.
